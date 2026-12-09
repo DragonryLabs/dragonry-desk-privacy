@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy - Dragonry Desk</title>
+<!-- Static, self-contained: no scripts, no external requests, no cookies. -->
+<style>
+  :root { --bg: #f4e9e0; --ink: #232b47; --dim: #5a6079; --rule: #dccdc2; --accent: #3b4a7a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141a2e; --ink: #ece6e0; --dim: #a3a8bd; --rule: #2b3352; --accent: #e8b9a4; } }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 760px; padding: 32px 16px 64px; color: var(--ink); background: var(--bg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 2em 0 0.4em; color: var(--accent); }
+  .meta { color: var(--dim); font-size: 0.9rem; margin: 0 0 1.5em; }
+  li { margin: 0.3em 0; }
+  code { font-size: 0.88em; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<h1>Privacy policy - Dragonry Desk</h1>
+
+<p class="meta">Effective date: 6 December 2026 (version 3.0). Dragonry Desk was formerly called Focus Dragonry. Publisher: Dragonry Labs. Contact: Dragonrylabs@outlook.com.</p>
+<p>Dragonry Desk ("the app", formerly Focus Dragonry) is developed by Dragonry Labs. This policy describes what data the app handles and where it goes. The short version: <strong>your data stays on your device.</strong></p>
+
+<h2>What the app stores</h2>
+<ul>
+<li><strong>Focus session history</strong> — timers you start, their durations, categories, and completion state.</li>
+<li><strong>Progress data</strong> — your dragon's name and evolution progress, achievements, streaks, and statistics derived from your sessions.</li>
+<li><strong>Tasks and notes</strong> — the tasks, projects, daily notes and end-of-day reviews you write in the app.</li>
+<li><strong>App settings</strong> — timer durations, theme, and similar preferences.</li>
+<li><strong>Diagnostic logs</strong> — technical log files that help diagnose problems.</li>
+</ul>
+<ul>
+<li><strong>Reminder choices</strong> — whether you asked for eye, stretch or water reminders.</li>
+</ul>
+<p>All of this is stored <strong>locally on your device</strong> in the app's private data folder. It is never uploaded, transmitted, or shared by the app.</p>
+
+<h2>What the app does NOT do</h2>
+<ul>
+<li>No accounts, sign-in, or personal profile.</li>
+<li>No analytics, telemetry, tracking, or advertising SDKs.</li>
+<li>No transmission of your data to the developer or any third party.</li>
+<li>No access to your files outside the app's own data folder, except files you explicitly choose when exporting or importing your data.</li>
+</ul>
+
+<h2>Purchases</h2>
+<p>The app is free. Nothing in it is paid, locked or advertised. <strong>Settings → About</strong> may show one optional "Buy me a coffee" link. It opens a web page in your browser; the app sends nothing with it and learns nothing from it. Any payment there is between you and that service, under its own terms.</p>
+
+<h2>Data retention and deletion</h2>
+<p>Your data stays on your device until you delete it. You can:</p>
+<ul>
+<li>Use <strong>Settings → Reset All Data</strong> to erase all sessions, achievements, and settings (a local backup copy is kept in the app's Backups folder).</li>
+<li>Uninstall the app, which removes its data folder entirely.</li>
+</ul>
+<p>The app also keeps a daily copy of its database in that Backups folder (the five newest copies are kept), so it can recover your history if the data file is ever damaged. A damaged file is renamed and left in the app's data folder. Backups never leave your device.</p>
+
+<h2>Notifications</h2>
+<p>When the app isn't in front, Windows notifications say when a session is about to end or has ended, with the session's name (what you typed in "What are you focusing on?"). They are shown by Windows on your PC like any other notification and can be turned off in <strong>Settings</strong> or in Windows.</p>
+
+<h2>Windows widget</h2>
+<p>The optional Windows 11 widget reads the same locally stored progress data to display your dragon. It does not transmit anything.</p>
+
+<h2>On-device AI (Copilot+ PCs)</h2>
+<p>On PCs that support Windows AI, the app can write your weekly reflection, plan a session, sort a session into a category and give your dragon a daily line. This uses the language model built into Windows, which runs on your PC. The app sends it only the figures and task names needed for that feature; nothing is sent over the internet by the app. You can turn this off in <strong>Settings → On-device AI</strong>, and Windows can turn it off for all apps in its own privacy settings.</p>
+
+<h2>Folder sync (optional, off by default)</h2>
+<p>If you choose a folder under <strong>Settings → Your data → Sync tasks and notes through a folder</strong>, the app keeps one file there (<code>dragonry-day.json</code>) with your tasks, projects, notes and day reviews, and merges changes found in it. The app itself does not use the network. If the folder belongs to a cloud service such as OneDrive, that service uploads the file under its own terms, and anyone who can open the folder can read it. Sessions, statistics and settings are not in the file. Choose <strong>Stop syncing</strong> to turn this off; the file is left in place for you to delete.</p>
+
+<h2>AI agents (optional, nothing is allowed until you say so)</h2>
+<p>Dragonry Desk can be used by AI assistants and scripts that run on your PC, through a small program installed with the app (<code>dragonry.exe</code>). It speaks MCP, the protocol assistants use for tools, over a local pipe. It has no network code and listens on no port.</p>
+<ul>
+<li><strong>Nothing is allowed by default.</strong> The first time an agent asks, the app shows its name and what it wants. You choose: read, add and change, delete. You can change or remove this at any time on the <strong>Agents</strong> page.</li>
+<li><strong>What an allowed agent can see:</strong> task titles, projects, tags, estimates and days; your daily notes (read access); the day's focus and task numbers. It cannot see your settings, statistics, achievements or backups.</li>
+<li><strong>Where that goes next is up to the agent.</strong> The app does not send your data anywhere, but an assistant that you allow may send what it reads to its own service, under that service's terms. Allow only assistants you trust with your tasks and notes.</li>
+<li><strong>Everything an agent does is listed</strong> on the Agents page with the time and the agent's name, and most changes can be undone there. The list stays on your PC and keeps the newest 2,000 entries. Text an agent adds to a note is not copied into the list.</li>
+<li><strong>Pause all agents</strong> stops every agent at once. <strong>Agent access</strong> off refuses everything, including new requests.</li>
+<li>Agents name themselves. The app cannot prove which program is asking, so allow a request only when you have just connected that assistant yourself.</li>
+</ul>
+
+<h2>Calendar (optional, off by default)</h2>
+<p>If you turn on <strong>Settings → Windows → Fit focus sessions around my calendar</strong>, Windows asks for your permission, and the app then reads the start times and titles of events in the calendars added to Windows for the next few hours, only when a focus session starts. It uses them to end the session before your next meeting. With the same setting on, the Today page also shows the times and titles of today's events. Calendar data is read-only, is not stored by the app and is never transmitted. You can turn this off at any time in the app or in Windows Settings → Privacy &amp; security → Calendar.</p>
+
+<h2>Sharing to the app</h2>
+<p>When you share text or a link to Dragonry Desk from another app, it is used as the name of a focus session and stored with your session history like any other session name.</p>
+
+<h2>Changes to this policy</h2>
+<p>If a future version of the app changes how data is handled, this policy will be updated and the effective date revised before that version ships.</p>
+
+<h2>Contact</h2>
+<p>Questions or concerns: Dragonrylabs@outlook.com.</p>
+
+</body>
+</html>
